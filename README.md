@@ -48,12 +48,13 @@ Voici quelques-unes des technologies que j’utilise fréquemment :
 
 Voici quelques-uns de mes dépôts épinglés / projets phares :
 
-| Nom | Description | Langage / tech |
-|---|---|---|
-| **Scripts** | Divers scripts utiles | C#, etc. |
-| **NoxBOT** | Bot multiplateforme pour Discord | JavaScript |
-| **jekyll-theme** | Thème Jekyll personnalisé | HTML / CSS / Jekyll |
-| **Quote** | Générateur de soumissions | — |
+| Nom | Description | Langage / tech | Site |
+|---|---|---|---|
+| **Scripts** | Divers scripts utiles | C#, etc. | — |
+| **NoxBOT** | Bot multiplateforme pour Discord | JavaScript | — |
+| **jekyll-theme** | Thème Jekyll personnalisé | HTML / CSS / Jekyll | — |
+| **ERP** | Solution d'entreprise | PHP / JS / Blade | [erp.jimmybedard.ca](https://erp.jimmybedard.ca) |
+| **Quote** | Générateur de soumissions | — | — |
 
 (Et bien d'autres encore !)
 
