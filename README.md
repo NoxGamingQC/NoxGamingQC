@@ -28,7 +28,7 @@ Voici quelques-unes des technologies que j’utilise fréquemment :
 
 ### Système d'exploitation
 ![Windows](https://img.shields.io/badge/Windows-357EC7?style=for-the-badge&logo=win11&logoColor=white)
-![Windows](https://img.shields.io/badge/MacOS-000000?style=for-the-badge&logo=macos&logoColor=white)
+![MacOS](https://img.shields.io/badge/MacOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 
 ### Frameworks & IDE
 ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
