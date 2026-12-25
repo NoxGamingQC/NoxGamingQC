@@ -27,7 +27,8 @@ J’ai déjà travaillé chez **ARM Canada** en tant que programmeur et aujourd�
 Voici quelques-unes des technologies que j’utilise fréquemment :
 
 ### Système d'exploitation
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-357EC7?style=for-the-badge&logo=win11&logoColor=white)
+![MacOS](https://img.shields.io/badge/MacOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 
 ### Frameworks & IDE
 ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
@@ -47,12 +48,13 @@ Voici quelques-unes des technologies que j’utilise fréquemment :
 
 Voici quelques-uns de mes dépôts épinglés / projets phares :
 
-| Nom | Description | Langage / tech |
-|---|---|---|
-| **Scripts** | Divers scripts utiles | C#, etc. |
-| **NoxBOT** | Bot multiplateforme pour Discord | JavaScript |
-| **jekyll-theme** | Thème Jekyll personnalisé | HTML / CSS / Jekyll |
-| **Quote** | Générateur de soumissions | — |
+| Nom | Description | Langage / tech | Site |
+|---|---|---|---|
+| **Scripts** | Divers scripts utiles | C#, etc. | — |
+| **NoxBOT** | Bot multiplateforme pour Discord | JavaScript | — |
+| **jekyll-theme** | Thème Jekyll personnalisé | HTML / CSS / Jekyll | — |
+| **ERP** | Solution d'entreprise | PHP / JS / Blade | [erp.jimmybedard.ca](https://erp.jimmybedard.ca) |
+| **Quote** | Générateur de soumissions | — | — |
 
 (Et bien d'autres encore !)
 
