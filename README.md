@@ -27,7 +27,8 @@ J’ai déjà travaillé chez **ARM Canada** en tant que programmeur et aujourd�
 Voici quelques-unes des technologies que j’utilise fréquemment :
 
 ### Système d'exploitation
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-357EC7?style=for-the-badge&logo=win11&logoColor=white)
+![Windows](https://img.shields.io/badge/MacOS-000000?style=for-the-badge&logo=macos&logoColor=white)
 
 ### Frameworks & IDE
 ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
